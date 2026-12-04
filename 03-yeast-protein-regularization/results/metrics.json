@@ -1,0 +1,83 @@
+{
+  "n_samples": 1484,
+  "class_counts": {
+    "CYT": 463,
+    "NUC": 429,
+    "MIT": 244,
+    "ME3": 163,
+    "ME2": 51,
+    "ME1": 44,
+    "EXC": 35,
+    "VAC": 30,
+    "POX": 20,
+    "ERL": 5
+  },
+  "cv_5fold": {
+    "Logistic Regression": {
+      "accuracy_mean": 0.5903,
+      "accuracy_std": 0.0254,
+      "macro_f1_mean": 0.556,
+      "macro_f1_oof": 0.5559
+    },
+    "Random Forest": {
+      "accuracy_mean": 0.6125,
+      "accuracy_std": 0.0334,
+      "macro_f1_mean": 0.5534,
+      "macro_f1_oof": 0.5676
+    },
+    "MLP (no regularization)": {
+      "accuracy_mean": 0.5222,
+      "accuracy_std": 0.0285,
+      "macro_f1_mean": 0.495,
+      "macro_f1_oof": 0.5113
+    },
+    "MLP + Dropout(0.3)": {
+      "accuracy_mean": 0.5923,
+      "accuracy_std": 0.0329,
+      "macro_f1_mean": 0.569,
+      "macro_f1_oof": 0.5722
+    },
+    "MLP + L2(1e-2)": {
+      "accuracy_mean": 0.5344,
+      "accuracy_std": 0.0278,
+      "macro_f1_mean": 0.4858,
+      "macro_f1_oof": 0.506
+    },
+    "MLP + Dropout + L2 + EarlyStop": {
+      "accuracy_mean": 0.5957,
+      "accuracy_std": 0.0285,
+      "macro_f1_mean": 0.5591,
+      "macro_f1_oof": 0.5597
+    },
+    "MLP + Reg + ClassWeights": {
+      "accuracy_mean": 0.5944,
+      "accuracy_std": 0.0279,
+      "macro_f1_mean": 0.5488,
+      "macro_f1_oof": 0.5447
+    }
+  },
+  "per_class_f1_unweighted": {
+    "CYT": 0.586,
+    "NUC": 0.561,
+    "MIT": 0.617,
+    "ME3": 0.779,
+    "ME2": 0.31,
+    "ME1": 0.648,
+    "EXC": 0.559,
+    "VAC": 0.0,
+    "POX": 0.629,
+    "ERL": 0.909
+  },
+  "per_class_f1_weighted": {
+    "CYT": 0.595,
+    "NUC": 0.539,
+    "MIT": 0.625,
+    "ME3": 0.78,
+    "ME2": 0.396,
+    "ME1": 0.645,
+    "EXC": 0.524,
+    "VAC": 0.0,
+    "POX": 0.629,
+    "ERL": 0.714
+  }
+}

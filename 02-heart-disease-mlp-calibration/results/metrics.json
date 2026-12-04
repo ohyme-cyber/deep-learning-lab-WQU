@@ -1,0 +1,32 @@
+{
+  "n_samples": 303,
+  "positive_rate": 0.4587,
+  "cv_5x3": {
+    "Logistic Regression": {
+      "roc_auc_mean": 0.9023,
+      "pr_auc_mean": 0.8967,
+      "brier_mean": 0.1233,
+      "acc_mean": 0.8274,
+      "roc_auc_std": 0.0279
+    },
+    "Random Forest": {
+      "roc_auc_mean": 0.9026,
+      "pr_auc_mean": 0.8985,
+      "brier_mean": 0.1267,
+      "acc_mean": 0.8317,
+      "roc_auc_std": 0.0318
+    },
+    "MLP (PyTorch)": {
+      "roc_auc_mean": 0.9047,
+      "pr_auc_mean": 0.9021,
+      "brier_mean": 0.122,
+      "acc_mean": 0.8406,
+      "roc_auc_std": 0.0258
+    }
+  },
+  "clinical_threshold_90pct_recall": {
+    "threshold": 0.19,
+    "recall": 0.9209,
+    "accuracy": 0.7459
+  }
+}

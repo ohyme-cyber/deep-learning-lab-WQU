@@ -1,3 +1,5 @@
+**English** | [简体中文](README.zh-CN.md)
+
 # Heart Disease Diagnosis with PyTorch MLP: Calibration & Clinical Thresholding
 
 Binary cardiovascular diagnosis on the UCI Cleveland Heart Disease dataset (**303 patients, 13 clinical features**) evaluated with **5×3 Repeated Stratified Cross-Validation**. A regularized PyTorch MLP trained with `BCEWithLogitsLoss` achieves **0.9047 ROC-AUC** and the **lowest Brier calibration error (0.1220)** across baselines, and supports cost-sensitive screening thresholding (**92.09% sensitivity at threshold 0.19**).

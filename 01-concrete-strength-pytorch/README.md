@@ -1,3 +1,5 @@
+**English** | [简体中文](README.zh-CN.md)
+
 # Predicting Concrete Strength with PyTorch
 
 Predicting the compressive strength of concrete from its mix recipe and age. A small neural network cuts the prediction error **by about 50% compared with linear regression** (RMSE 5.2 vs 10.5 MPa, 5-fold cross-validation).

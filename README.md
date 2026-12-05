@@ -1,3 +1,5 @@
+**English** | [简体中文](README.zh-CN.md)
+
 # Deep Learning Foundations Portfolio (WQU Track)
 
 Personal deep learning engineering portfolio tracking independent PyTorch implementations inspired by the **WorldQuant University (WQU) Deep Learning Fundamentals Lab** curriculum (12 projects across 2 progressive units: core neural networks & optimization in Unit 1, followed by CNNs and vision/sequence foundations in Unit 2).

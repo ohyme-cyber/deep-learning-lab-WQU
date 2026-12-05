@@ -1,3 +1,5 @@
+**English** | [简体中文](README.zh-CN.md)
+
 # Protein Localization Classification: Regularization & Imbalance Ablation
 
 Controlled ablation study on the UCI Yeast 10-class protein localization dataset (**1,484 proteins, 8 sequence-derived features**, extreme **93:1 class imbalance** from `CYT=463` to `ERL=5`). Regularization rescues a high-capacity PyTorch MLP from severe overfitting, lifting 5-fold Stratified CV accuracy by **+7.4 percentage points** (`52.22% → 59.57%`) and Macro-F1 from **`0.4950` to `0.5690`** (with `Dropout(0.3)`).
